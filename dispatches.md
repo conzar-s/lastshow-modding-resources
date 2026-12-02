@@ -1,0 +1,355 @@
+# Every document.dispatchEvent(...) in the Last Show bundle
+## Boot & Connection (26)
+
+- `WarsLib.js:8252` **loadingEvent** - `i.percentage, i.message, i.loadingType, i.fake`
+- `WarsLib.js:9339` **playerLoadedEvent** - `e, t`
+- `WarsLib.js:9412` **loadingEvent** - `i, this.t("download-avatar"`
+- `WarsLib.js:9430` **loadingEvent** - `a, this.t("download-lobby"`
+- `WarsLib.js:9573` **errorEvent** - ``${t.displayName} has left the game.`, 5 * 1e3`
+- `WarsLib.js:9660` **handshakeCompleteEvent**
+- `WarsLib.js:9668` **loadingEvent** - `50, this.t("handshake"`
+- `WarsLib.js:9679` **handshakeCompleteEvent**
+- `WarsLib.js:9685` **playersSyncEvent** - `e.players`
+- `WarsLib.js:9692` **handshakeCompleteEvent**
+- `WarsLib.js:9796` **roomCodeEvent** - `this.roomCode`
+- `WarsLib.js:9816` **roomCodeEvent** - `this.roomCode`
+- `WarsLib.js:9817` **loadingEvent** - `100, this.t("loading-avatar-select"`
+- `WarsLib.js:9818` **loadingEvent** - `100, this.t("loading-lobby"`
+- `WarsLib.js:9826` **loadingEvent** - `100, "done", $n.MainMenu, !1`
+- `index.js:19629` **appReadyEvent** - `"appReadyEvent", {}`
+- `index.js:19636` **loadingEvent** - `10, f("loading-message-3"`
+- `index.js:19646` **loadingEvent** - `50, i("loading-message-2"`
+- `index.js:19646` **loadingEvent** - `30, i("loading-message-1"`
+- `index.js:19649` **errorEvent** - ``Error Creating Game: ${a}`, 5e3`
+- `index.js:19649` **loadingEvent** - `-1, "error", zs.MainMenu, !1`
+- `index.js:25089` **networkStatusEvent** - `!1`
+- `index.js:25138` **networkStatusEvent** - `!1`
+- `index.js:25138` **networkStatusEvent** - `!0`
+- `index.js:25144` **restartAppEvent**
+- `index.js:25151` **rpcMessageEvent** - `s`
+
+## Scene / Game Flow (23)
+
+- `WarsLib.js:7728` **sceneLoadedEvent** - `this.sceneName`
+- `WarsLib.js:7737` **sceneLoadedEvent** - `this.sceneName`
+- `WarsLib.js:8060` **displayGameTransitionEvent** - `e`
+- `WarsLib.js:8061` **overlayEvent** - `e`
+- `WarsLib.js:8062` **phaseCompleteEvent** - `e`
+- `WarsLib.js:8066` **cinematicEvent** - `e, t, n, i, a, o`
+- `WarsLib.js:8127` **pauseEvent** - `e`
+- `WarsLib.js:8143` **pauseEvent** - `this.gameState.currentPlayer.uid`
+- `WarsLib.js:8718` **resumeGameEvent**
+- `WarsLib.js:8734` **resumeGameEvent**
+- `WarsLib.js:9187` **sceneContextEvent** - `e`
+- `WarsLib.js:9523` **cinematicEvent** - `this.roundData.camera, "CAMERA_04_MainScreenViewSTATIC", 0, ya.LoopOnce, 0, 1`
+- `WarsLib.js:9565` **loadSceneEvent** - `this.nextScene`
+- `WarsLib.js:9577` **pauseEvent** - `this.currentPlayer.uid`
+- `WarsLib.js:9590` **pauseGameEvent** - `!1, i.reason`
+- `WarsLib.js:9835` **loadSceneEvent** - `nt.Lobby`
+- `WarsLib.js:9876` **loadSceneEvent** - `this.gameState.nextScene`
+- `WarsLib.js:9878` **loadSceneEvent** - `this.gameState.nextScene`
+- `WarsLib.js:10030` **startGameEvent**
+- `WarsLib.js:10068` **loadSceneEvent** - `nt.SelectAvatar`
+- `WarsLib.js:10147` **loadSceneEvent** - `nt.Lobby`
+- `index.js:17460` **displayGameTransitionEvent** - `0`
+- `index.js:17529` **setGameConfigEvent** - `h, D, j, l, W, b`
+
+## Players / Host / Lobby State (32)
+
+- `WarsLib.js:8134` **positionHostEvent** - `e, t`
+- `WarsLib.js:8153` **spectatorCountEvent** - `e.length`
+- `WarsLib.js:8276` **updateHostSubtitleSettingsEvent** - `i.uid`
+- `WarsLib.js:8496` **teardownHostEvent** - `i.hostId`
+- `WarsLib.js:8566` **updateCurrentPlayerEvent** - `a, o, "", "", "default", !1`
+- `WarsLib.js:8957` **positionHostEvent** - `this.winnerId, "offscreen"`
+- `WarsLib.js:9510` **joinGameEvent** - `i, this.players.size - 1, i.uid === this.hostId`
+- `WarsLib.js:9514` **positionHostEvent** - `i.uid, a`
+- `WarsLib.js:9519` **positionHostEvent** - `i.uid, i.position`
+- `WarsLib.js:9520` **spectatorCountEvent** - `this.gameStateData.spectators.length`
+- `WarsLib.js:9526` **isSpectatorEvent** - `n`
+- `WarsLib.js:9529` **isSpectatorEvent** - `!0`
+- `WarsLib.js:9554` **isSpectatorEvent** - `i`
+- `WarsLib.js:9557` **updatePlayerEvent** - `e, e.avatarId`
+- `WarsLib.js:9560` **positionHostEvent** - `e.uid, e.position`
+- `WarsLib.js:9565` **joinGameEvent** - `e, parseInt(e.spawnPosition ?? ""`
+- `WarsLib.js:9565` **playerCountEvent** - `this.players.size`
+- `WarsLib.js:9576` **playerCountEvent** - `this.players.size`
+- `WarsLib.js:9576` **leaveGameEvent** - `e`
+- `WarsLib.js:9577` **hostEvent** - `e, t, e === this.currentPlayer.uid`
+- `WarsLib.js:9606` **isSpectatorEvent** - `!0`
+- `WarsLib.js:9660` **hostEvent** - `this.currentPlayer.uid, e.isHost, !0`
+- `WarsLib.js:9660` **updateCurrentPlayerEvent** - `this.currentPlayer.displayName, this.currentPlayer.description, this.currentPlay...`
+- `WarsLib.js:9679` **hostEvent** - `e.hostId, e.isHost, e.isHost`
+- `WarsLib.js:9818` **hostEvent** - `(_ = this.gameState`
+- `WarsLib.js:9818` **playerCountEvent** - `l.size`
+- `WarsLib.js:9818` **updateCurrentPlayerEvent** - `c.displayName, c.description, c.profileImageUrl, c.avatarId, c.podiumId, u`
+- `WarsLib.js:9819` **hostEvent** - `this.gameState.hostId, !0, ((w = this.gameState`
+- `WarsLib.js:9819` **playerCountEvent** - `c.size`
+- `WarsLib.js:10128` **positionHostEvent** - `this.fatalityPlayerId, "offscreen"`
+- `index.js:17488` **updateCurrentPlayerEvent** - `x.displayName ?? "", x.description ?? "", x.profileImageUrl ?? null, x.avatarId ...`
+- `index.js:17507` **updateCurrentPlayerEvent** - `q.displayName ?? "", q.description ?? "", q.profileImageUrl ?? null, q.avatarId ...`
+
+## Round / Question / Voting (63)
+
+- `WarsLib.js:8064` **allowVotingEvent** - `n`
+- `WarsLib.js:8064` **displayTimerEvent** - `t`
+- `WarsLib.js:8070` **displayAnswerEvent** - `t + 1, e, a, r, o, n, i`
+- `WarsLib.js:8071` **displayTimerEvent** - `t`
+- `WarsLib.js:8095` **displayTimerEvent** - `n`
+- `WarsLib.js:8096` **displayTextEvent** - `a, t[0].text`
+- `WarsLib.js:8098` **displayTextEvent** - `it.WAITING_TEXT, u`
+- `WarsLib.js:8105` **displayTextEvent** - `this.getTopicTextId(n`
+- `WarsLib.js:8106` **displayTimerEvent** - `n`
+- `WarsLib.js:8107` **displayTextEvent** - `this.getTopicTextId(i`
+- `WarsLib.js:8109` **displayTextEvent** - `it.WAITING_TEXT, c`
+- `WarsLib.js:8116` **displayTextEvent** - `this.getTopicTextId(n`
+- `WarsLib.js:8117` **displayTextEvent** - `it.WAITING_TEXT, ""`
+- `WarsLib.js:8117` **displayTextEvent** - `it.WAITING_TEXT, e`
+- `WarsLib.js:8124` **tallyVoteEvent** - `i, t, n`
+- `WarsLib.js:8127` **displayTextEvent** - `it.WAITING_HOST, this.t("waiting-host"`
+- `WarsLib.js:8135` **displayTextEvent** - `it.WAITING_HOST, this.t("waiting-host"`
+- `WarsLib.js:8139` **displayTextEvent** - `this.getTopicTextId(i`
+- `WarsLib.js:8148` **displayPrizeEvent** - `e`
+- `WarsLib.js:8148` **displayTextEvent** - `"winner-display-name", n.displayName`
+- `WarsLib.js:8148` **displayTextEvent** - `"prize-text", t`
+- `WarsLib.js:8157` **playerAnsweredEvent** - `e`
+- `WarsLib.js:8162` **pointUpdateEvent** - `n.uid, n.points`
+- `WarsLib.js:8172` **displayScoreEvent** - `e, n`
+- `WarsLib.js:8176` **displayTextEvent** - `it.WAITING_HOST, ""`
+- `WarsLib.js:8204` **displayVotingMessageEvent** - `(i == null ? void 0 : i.message`
+- `WarsLib.js:8264` **resetAnswersEvent** - `(i == null ? void 0 : i.playerId`
+- `WarsLib.js:8270` **displayPlayerVoteEvent** - `i.position, i.delay`
+- `WarsLib.js:8276` **displayTextEvent** - `it.HOST, i.text`
+- `WarsLib.js:8528` **playerInputEvent** - `n, -1`
+- `WarsLib.js:8535` **playerInputEvent** - `i, -1`
+- `WarsLib.js:8646` **playerVoteEvent** - `this.answerEntry.playerId, this.isSelected`
+- `WarsLib.js:8715` **displayPlayerVoteEvent** - `this.position + 1, 250`
+- `WarsLib.js:8731` **displayPlayerVoteEvent** - `this.position + 1, 250`
+- `WarsLib.js:8818` **displayTextEvent** - `it.HOST, t.text`
+- `WarsLib.js:8825` **displayTextEvent** - `it.HOST, a.text`
+- `WarsLib.js:9025` **displayTextEvent** - `"time-to-vote", t[Math.floor(Math.random(`
+- `WarsLib.js:9449` **displayTextEvent** - `"question", ""`
+- `WarsLib.js:9520` **stateSyncEvent** - `this.roundData`
+- `WarsLib.js:9549` **displayTextEvent** - `e, t.text`
+- `WarsLib.js:9551` **displayTextEvent** - `it.QUESTION_TEXT, this.roundData.question ?? ""`
+- `WarsLib.js:9551` **stateSyncEvent** - `e`
+- `WarsLib.js:9577` **displayTextEvent** - `it.LOBBY_WAITING_HOST, ""`
+- `WarsLib.js:9637` **stateSyncEvent** - `this.roundData`
+- `WarsLib.js:9642` **stateSyncEvent** - `this.roundData`
+- `WarsLib.js:9660` **stateSyncEvent** - `this.roundData`
+- `WarsLib.js:9679` **stateSyncEvent** - `this.roundData`
+- `WarsLib.js:9692` **stateSyncEvent** - `this.roundData`
+- `WarsLib.js:9818` **displayTextEvent** - `it.LOBBY_WAITING_HOST, this.t("waiting-host-start"`
+- `WarsLib.js:9818` **displayTextEvent** - `it.SHOP_HEADLINE, this.t("founders-club"`
+- `WarsLib.js:9830` **displayTextEvent** - `"question", _.question`
+- `WarsLib.js:10124` **displayTextEvent** - `"eliminated-text", i`
+- `WarsLib.js:10127` **eliminationEvent** - `t.fatalityId`
+- `WarsLib.js:10138` **displayTextEvent** - `it.INFO_HEADING, o`
+- `WarsLib.js:10138` **displayTextEvent** - `"topic-text", a.text`
+- `WarsLib.js:10138` **displayTextEvent** - `"topic-heading", o`
+- `WarsLib.js:10138` **displayTextEvent** - `it.INFO_TEXT, a.text`
+- `WarsLib.js:10144` **displayTextEvent** - `it.INFO_SUBHEADING, i`
+- `WarsLib.js:10144` **displayTextEvent** - `it.INFO_TEXT, a`
+- `WarsLib.js:10144` **displayTextEvent** - `it.INFO_HEADING, r`
+- `WarsLib.js:10144` **displayTextEvent** - `"topic-heading", r`
+- `WarsLib.js:10144` **displayTextEvent** - `"topic-text", a`
+- `index.js:19698` **stateSyncEvent** - `s`
+
+## Fatality / Final Showdown (6)
+
+- `WarsLib.js:8149` **movePlayerToFatalityEvent** - `e`
+- `WarsLib.js:8150` **doFatalityEvent** - `e`
+- `WarsLib.js:8151` **moveFinalShowdownEvent** - `e`
+- `WarsLib.js:8152` **talkToFinalShowdownPlayerEvent** - `e, t`
+- `WarsLib.js:8154` **finalPedestalRiseEvent** - `e`
+- `WarsLib.js:9718` **fatalityDeathEvent** - `this.id`
+
+## Audio (70)
+
+- `WarsLib.js:7834` **playPreloadAudioEvent** - `"sfx", "nametag-sfx", 1, !1`
+- `WarsLib.js:7839` **playPreloadAudioEvent** - `"sfx", "nametag-sfx", 1, !1`
+- `WarsLib.js:7846` **preloadAudioEvent** - `"sfx", "nametag-sfx", this.nameTagSound`
+- `WarsLib.js:7846` **preloadAudioEvent** - `"sfx", "walk-sfx", this.avatorWalkSound`
+- `WarsLib.js:7864` **playPreloadAudioEvent** - `"sfx", "walk-sfx", 1, !1`
+- `WarsLib.js:7949` **musicCueComplete** - `this.musicUid`
+- `WarsLib.js:7962` **musicCueComplete** - `this.sfxUid`
+- `WarsLib.js:7981` **musicCueComplete** - `this.sfxUid`
+- `WarsLib.js:7990` **musicCueComplete** - `e`
+- `WarsLib.js:7993` **musicCueComplete** - `e`
+- `WarsLib.js:7998` **musicCueComplete** - `e`
+- `WarsLib.js:8001` **musicCueComplete** - `e`
+- `WarsLib.js:8021` **musicCueComplete** - `this.sfxUid`
+- `WarsLib.js:8021` **musicCueComplete** - `this.musicUid`
+- `WarsLib.js:8125` **musicCue** - `e, t, n, i`
+- `WarsLib.js:8126` **audioCueEvent** - `"sfx", e, t, n, i`
+- `WarsLib.js:8128` **playVoiceEvent** - `e, t, n, i, a, o, r, l`
+- `WarsLib.js:8136` **stopAudioCueEvent** - `e`
+- `WarsLib.js:8155` **preloadAudioEvent** - `e, t, n`
+- `WarsLib.js:8156` **playPreloadAudioEvent** - `e, t, n, i`
+- `WarsLib.js:8364` **audioCueEvent** - `i.channel, i.uid, i.url, i.volume, i.loop`
+- `WarsLib.js:8528` **audioCueEvent** - `"sfx", "point", "audio/sfx/point.mp3", 1, !1`
+- `WarsLib.js:8529` **playPreloadAudioEvent** - `"sfx", "typing-sfx", 1, !1`
+- `WarsLib.js:8537` **preloadAudioEvent** - `"sfx", "typing-sfx", this.typingSound`
+- `WarsLib.js:8542` **preloadAudioEvent** - `"sfx", "clock-ticking-sfx", this.clockTicking`
+- `WarsLib.js:8542` **preloadAudioEvent** - `"sfx", "clock-ticking-seconds-left-sfx", this.clockTickingSecondsLeft`
+- `WarsLib.js:8555` **playPreloadAudioEvent** - `"sfx", "clock-ticking-sfx", .8, !1`
+- `WarsLib.js:8555` **playPreloadAudioEvent** - `"sfx", "clock-ticking-seconds-left-sfx", .8, !1`
+- `WarsLib.js:8566` **audioCueEvent** - `"sfx", "point", "audio/sfx/point.mp3", 1, !1`
+- `WarsLib.js:8568` **playPreloadAudioEvent** - `"sfx", "typing-sfx", 1, !1`
+- `WarsLib.js:8569` **playPreloadAudioEvent** - `"sfx", "typing-sfx", 1, !1`
+- `WarsLib.js:8575` **preloadAudioEvent** - `"sfx", "typing-sfx", "audio/sfx/typing.mp3"`
+- `WarsLib.js:8580` **audioCueEvent** - `"sfx", "point", "audio/sfx/point.mp3", 1, !1`
+- `WarsLib.js:8648` **preloadAudioEvent** - `"sfx", "answer-appearing-sfx", this.answerAppearingSound`
+- `WarsLib.js:8664` **playPreloadAudioEvent** - `"sfx", "answer-appearing-sfx", 1, !1`
+- `WarsLib.js:8712` **audioCueEvent** - `"sfx", "point", "audio/sfx/reveal.mp3", 1, !1`
+- `WarsLib.js:8725` **audioCueEvent** - `"sfx", "point", "audio/sfx/coin.mp3", 1, !1`
+- `WarsLib.js:8813` **preloadAudioEvent** - `"sfx", "wylde-drop-sfx", this.wyldeDrop`
+- `WarsLib.js:8830` **audioCueEvent** - `"sfx", "wyld-laugh", n, 1, !1`
+- `WarsLib.js:8839` **playPreloadAudioEvent** - `"sfx", "wylde-drop-sfx", 1, !1`
+- `WarsLib.js:8942` **playPreloadAudioEvent** - `"sfx", "prize-fall", 1, !1`
+- `WarsLib.js:8942` **preloadAudioEvent** - `"sfx", "prize-fall", "audio/sfx/prize-falling.mp3"`
+- `WarsLib.js:9817` **musicCue** - `pI(`
+- `WarsLib.js:9818` **musicCue** - `"lobby-intro", "audio/music/lobby-intro.mp3", .5, !1`
+- `WarsLib.js:9873` **musicCue** - `"lobby-loop", "audio/music/lobby-loop.mp3", .5, !0`
+- `WarsLib.js:9874` **playPreloadAudioEvent** - `"sfx", "vote-sfx", 1, !1`
+- `WarsLib.js:9898` **playPreloadAudioEvent** - `"sfx", "point", 1, !1`
+- `WarsLib.js:9899` **playPreloadAudioEvent** - `"sfx", "setting-menu-trigger-sfx", 1, !1`
+- `WarsLib.js:10041` **playPreloadAudioEvent** - `"sfx", "shop-trigger-sfx", 1, !1`
+- `WarsLib.js:10124` **audioCueEvent** - `"sfx", "pedestal", "audio/sfx/pedestal.mp3", 1, !1`
+- `WarsLib.js:10126` **changeVolumeWithTransitionEvent** - `"music", 4, 1`
+- `WarsLib.js:10127` **audioCueEvent** - `"sfx", "fatality", o, 1, !1`
+- `WarsLib.js:10127` **playPreloadAudioEvent** - `"music", "fatality-climax", 1, !1`
+- `WarsLib.js:10129` **audioCueEvent** - `"sfx", "pedestal", "audio/sfx/pedestal.mp3", 1, !1`
+- `WarsLib.js:10228` **preloadAudioEvent** - `"sfx", "setting-menu-trigger-sfx", this.settingMenuTriggerSound`
+- `WarsLib.js:10228` **preloadAudioEvent** - `"sfx", "shop-trigger-sfx", this.shopTriggerSound`
+- `WarsLib.js:10228` **preloadAudioEvent** - `"sfx", "vote-sfx", this.voteSound`
+- `WarsLib.js:10228` **preloadAudioEvent** - `"sfx", "point", "audio/sfx/point.mp3"`
+- `index.js:13515` **audioPlaybackCompleteEvent** - `this.eventId`
+- `index.js:17458` **audioVolumeEvent** - `"sfx", h`
+- `index.js:17458` **audioVolumeEvent** - `"sfx", u`
+- `index.js:17458` **audioVolumeEvent** - `"music", d`
+- `index.js:17458` **audioVolumeEvent** - `"music", u`
+- `index.js:17491` **playPreloadAudioEvent** - `"sfx", "shop-trigger-sfx", 1, !1`
+- `index.js:17523` **playPreloadAudioEvent** - `"sfx", "point", 1, !1`
+- `index.js:17524` **playPreloadAudioEvent** - `"sfx", "point", 1, !1`
+- `index.js:19655` **playPreloadAudioEvent** - `"sfx", "point", 1, !1`
+- `index.js:19663` **audioCueEvent** - `"sfx", "point", "audio/sfx/point.mp3", 1, !1`
+- `index.js:19698` **preloadAudioEvent** - `"sfx", "transition-sfx", "audio/sfx/TransitionSFX.mp3"`
+- `index.js:19698` **playPreloadAudioEvent** - `"sfx", "transition-sfx", .3, !1`
+
+## Animation / Entity State (16)
+
+- `WarsLib.js:8065` **playAnimationEvent** - `e, t, n, i`
+- `WarsLib.js:8148` **playAnimationEvent** - `"confetti-3", "ConfettiDrop", !0, !1`
+- `WarsLib.js:8148` **playAnimationEvent** - `"confetti-2", "ConfettiDrop", !0, !1`
+- `WarsLib.js:8148` **playAnimationEvent** - `"confetti-1", "ConfettiDrop", !0, !1`
+- `WarsLib.js:8148` **playAnimationEvent** - `"confetti-0", "ConfettiDrop", !0, !1`
+- `WarsLib.js:9728` **animationCompleteEvent** - `this.uuid, this.id`
+- `WarsLib.js:9730` **animationCompleteEvent** - `this.uuid, this.id`
+- `WarsLib.js:9896` **playerAnimationEvent** - `(a = (i = this.gameState`
+- `WarsLib.js:9897` **typingInputEvent** - `(n = (t = this.gameState`
+- `index.js:13513` **playAnimationEvent** - `this.entityId, i, !0, !1`
+- `index.js:13515` **playAnimationEvent** - `this.entityId, e, !0, !1`
+- `index.js:13519` **playAnimationEvent** - `this.entityId, this.entityId === m0.BRAIN_ROT ? "Idle_Timer" : "Idle", !0, !1`
+- `index.js:13526` **playAnimationEvent** - `this.entityId, i, !0, !1`
+- `index.js:25157` **typingInputEvent** - `t.uid`
+- `index.js:25158` **playerAnimationEvent** - `t.uid, t.animationId`
+- `index.js:25159` **playerMovementEvent** - `t`
+
+## UI Context / Menus / Buttons (59)
+
+- `WarsLib.js:5989` **butttonPressedEvent** - `this.id, this.enableOverlay`
+- `WarsLib.js:5998` **selectedEvent** - `this.id`
+- `WarsLib.js:8072` **uiContextEvent** - `Se.INPUT, (o = this.gameState.currentPlayer`
+- `WarsLib.js:8084` **uiContextEvent** - `Se.SPECTATEQUESTION, (l = this.gameState.currentPlayer`
+- `WarsLib.js:8096` **uiContextEvent** - `i`
+- `WarsLib.js:8098` **uiContextEvent** - `Se.SPECTATETOPIC, (m = this.gameState.currentPlayer`
+- `WarsLib.js:8103` **uiContextEvent** - `Se.SPECTATETOPIC, (r = this.gameState.currentPlayer`
+- `WarsLib.js:8105` **uiContextEvent** - `n`
+- `WarsLib.js:8107` **uiContextEvent** - `i`
+- `WarsLib.js:8109` **uiContextEvent** - `Se.SPECTATETOPIC, (f = this.gameState.currentPlayer`
+- `WarsLib.js:8114` **uiContextEvent** - `Se.SPECTATETOPIC, (r = this.gameState.currentPlayer`
+- `WarsLib.js:8116` **uiContextEvent** - `n`
+- `WarsLib.js:8118` **displayImageEvent** - `e, t`
+- `WarsLib.js:8135` **uiContextEvent** - `e`
+- `WarsLib.js:8137` **hideSubtitleEvent** - `e`
+- `WarsLib.js:8148` **uiContextEvent** - `Se.WINNER`
+- `WarsLib.js:8172` **uiContextEvent** - `Se.SCORES`
+- `WarsLib.js:8173` **changeLanguageEvent** - `e`
+- `WarsLib.js:8522` **displayHTMLInputWidgetEvent** - `!0`
+- `WarsLib.js:8525` **displayHTMLInputWidgetEvent** - `!1`
+- `WarsLib.js:8528` **displayHTMLInputWidgetEvent** - `!1`
+- `WarsLib.js:8537` **loadHTMLInputWidgetEvent** - `!0`
+- `WarsLib.js:8538` **loadHTMLInputWidgetEvent** - `!1`
+- `WarsLib.js:8563` **displayHTMLClipboardEvent** - `!0`
+- `WarsLib.js:8566` **loadHTMLClipboardEvent** - `!1`
+- `WarsLib.js:8575` **loadHTMLClipboardEvent** - `!0`
+- `WarsLib.js:8576` **loadHTMLClipboardEvent** - `!1`
+- `WarsLib.js:9817` **clipboardDataEvent** - `this.gameState.currentPlayer.displayName, this.gameState.currentPlayer.descripti...`
+- `WarsLib.js:9830` **uiContextEvent** - `I`
+- `WarsLib.js:9832` **displayImageEvent** - `"screen", "img/UI/transparent-1px.png"`
+- `WarsLib.js:9919` **uiContextEvent** - `Se.CLEAR`
+- `WarsLib.js:9928` **uiContextEvent** - `Se.CLEAR`
+- `WarsLib.js:9939` **uiContextEvent** - `Se.TOPIC_INPUT, this.gameState.currentPlayer.uid`
+- `WarsLib.js:9949` **uiContextEvent** - `Se.CLEAR`
+- `WarsLib.js:9972` **uiContextEvent** - `Se.CLEAR`
+- `WarsLib.js:9982` **uiContextEvent** - `Se.CLEAR`
+- `WarsLib.js:9993` **uiContextEvent** - `Se.CLEAR`
+- `WarsLib.js:10026` **uiContextEvent** - `Se.GAME_CONFIG`
+- `WarsLib.js:10041` **uiContextEvent** - `Se.SHOP`
+- `WarsLib.js:10044` **uiContextEvent** - `Se.ADDBOT`
+- `WarsLib.js:10050` **uiContextEvent** - `Se.INVITE_PLAYERS`
+- `WarsLib.js:10053` **inputWidgetPressEvent** - `t.id`
+- `WarsLib.js:10056` **spectatorInfoPressEvent** - `t.id`
+- `WarsLib.js:10059` **avatarSelectPressEvent** - `t.id`
+- `WarsLib.js:10062` **clipboardPressEvent** - `t.id`
+- `WarsLib.js:10065` **audioControlsPressEvent** - `t.id`
+- `WarsLib.js:10080` **uiContextEvent** - `Se.JOIN_SERVER`
+- `WarsLib.js:10091` **uiContextEvent** - `Se.QUIT_MENU`
+- `WarsLib.js:10109` **displayPlayerInfoEvent**
+- `WarsLib.js:10112` **uiContextEvent** - `Se.HOW_TO_PLAY`
+- `WarsLib.js:10115` **uiContextEvent** - `Se.LANGUAGE_SELECTOR`
+- `index.js:17458` **disableUIOverlayEvent**
+- `index.js:17524` **disableUIOverlayEvent**
+- `index.js:17526` **uiContextEvent** - `wt.ADD_PLAYERS`
+- `index.js:17528` **disableUIOverlayEvent**
+- `index.js:18900` **disableUIOverlayEvent**
+- `index.js:19655` **disableUIOverlayEvent**
+- `index.js:19686` **enableUIOverlayEvent**
+- `index.js:19698` **disableUIOverlayEvent**
+
+## Shop & Rewards (21)
+
+- `WarsLib.js:8228` **sendPlayerReadyEvent** - `i.uid`
+- `WarsLib.js:8478` **sendPlayerAllAccessStatusEvent** - `i.playerId, i.allAccess`
+- `WarsLib.js:8484` **sendPlayerBaseGameAccessStatusEvent** - `i.playerId, i.baseGameAccess`
+- `WarsLib.js:9777` **inGameLaunchStatusDataEvent** - `e`
+- `WarsLib.js:9778` **inGameInviteRewardsDataEvent** - `e`
+- `WarsLib.js:9779` **inGameRewardsDataEvent** - `e`
+- `WarsLib.js:9780` **shopDataEvent** - `e`
+- `WarsLib.js:9782` **inGameServerRewardsDataEvent** - `e`
+- `WarsLib.js:9818` **inGameInviteRewardsDataEvent** - `A`
+- `WarsLib.js:9818` **inGameRewardsDataEvent** - `h`
+- `WarsLib.js:9818` **inGameServerRewardsDataEvent** - `f`
+- `WarsLib.js:9818` **shopDataEvent** - `this.gameState.getStoreItems(`
+- `WarsLib.js:9842` **inGameServerRewardsDataEvent** - `a`
+- `WarsLib.js:9844` **shopDataEvent** - `o`
+- `WarsLib.js:9858` **sendPlayerAllAccessStatusEvent** - `(u = (c = this.gameState`
+- `WarsLib.js:10206` **purchaseItemLoadingEvent** - `!0`
+- `WarsLib.js:10213` **purchaseItemLoadingEvent** - `!0`
+- `WarsLib.js:10227` **purchaseItemLoadingEvent** - `!1`
+- `WarsLib.js:10227` **shopPurchaseEvent** - `{ sku_id: t.sku_id, status: "success" }`
+- `WarsLib.js:10241` **sendPlayerBaseGameAccessStatusEvent** - `(n = (t = this.gameState`
+- `index.js:17485` **shopPurchaseEvent** - `{ sku_id: P, status: "start", user: { id: ((q = g == null ? void 0 : g.user`
+
+## Server RPC / Bots / Debug (7)
+
+- `WarsLib.js:7571` **renderInfo** - `"renderInfo", { detail: (t = this.renderer`
+- `WarsLib.js:8216` **displayFakeBotTypingEvent** - `i.bots, i.delays, i.durations`
+- `WarsLib.js:8222` **stopFakeBotTypingEvent** - `i.bots`
+- `WarsLib.js:8234` **SendGameModeEvent** - `i.mode`
+- `WarsLib.js:8454` **addBotEvent** - `i.uid`
+- `WarsLib.js:8460` **removeBotEvent** - `i.uid`
+- `WarsLib.js:8466` **sendBotsMovementEvent** - `i.botIds, i.destinationPoints`
+
+
